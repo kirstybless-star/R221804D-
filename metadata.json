@@ -1,0 +1,7 @@
+{
+  "name": "Copy of e-planning system",
+  "description": "Digital planning and e-governance platform for the City of Harare, streamlining development permit applications and urban planning administration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
